@@ -1,0 +1,8 @@
+{
+  "name": "Modern Journal",
+  "description": "A clean, modern blog template with multiple pages and responsive design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
